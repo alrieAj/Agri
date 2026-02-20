@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AgriWebsite - Educational Platform</title>
+<style>
+/* Body and background */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    color: #333;
+    background-image: url('wood.jpg');
+    background-size: cover;      
+    background-repeat: no-repeat;
+    background-attachment: fixed; 
+    background-position: center;
+    scroll-behavior: smooth; /* Smooth scroll */
+}
+
+/* Semi-transparent container */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 120px auto 20px auto; /* space for sticky header + navbar */
+    background-color: rgba(255, 255, 255, 0.95); 
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* Header */
+header {
+    background-color: rgba(76, 175, 80, 0.9);
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2rem;
+}
+
+/* Navbar */
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 15px; /* space between buttons */
+    background-color: #3a8a3a;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    padding: 10px 0;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+nav a.nav-button {
+    background-color: #4CAF50;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+nav a.nav-button:hover {
+    background-color: #2d6d2d;
+    transform: scale(1.05);
+}
+
+/* Section titles */
+section {
+    margin-bottom: 50px;
+}
+
+h2 {
+    color: #2c6e2c;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #4CAF50;
+    padding-bottom: 5px;
+}
+
+/* Cards */
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    flex: 1 1 300px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    margin: 10px 0;
+    color: #2c6e2c;
+}
+
+.card p {
+    font-size: 0.95rem;
+}
+
+/* Footer */
+footer {
+    background-color: #4CAF50;
+    color: white;
+    text-align: center;
+    padding: 20px 10px;
+    margin-top: 40px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .card-container {
+        flex-direction: column;
+    }
+    nav {
+        flex-direction: column;
+        top: 80px;
+    }
+    nav a {
+        text-align: center;
+        margin: 5px 0;
+    }
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>AgriWebsite</h1>
+    <p>Educational platform about animals, fruits, and vegetables</p>
+</header>
+
+<nav>
+    <a href="#animals" class="nav-button">Animals</a>
+    <a href="#fruits" class="nav-button">Fruits</a>
+    <a href="#vegetables" class="nav-button">Vegetables</a>
+</nav>
+
+<div class="container">
+
+<!-- Animals Section -->
+<section id="animals">
+<h2>Animals</h2>
+<div class="card-container">
+    <div class="card">
+        <img src="cow.jpeg" alt="Cow">
+        <h3>Cow</h3>
+        <p>Cows are domesticated animals commonly raised for milk, meat, and leather. They are an important part of agriculture.</p>
+        <p><strong>Vitamins:</strong> Milk provides vitamin B12, riboflavin, and vitamin D.</p>
+    </div>
+    <div class="card">
+        <img src="chicken.jpg" alt="Chicken">
+        <h3>Chicken</h3>
+        <p>Chickens are raised for eggs and meat. They are versatile and an easy source of protein.</p>
+        <p><strong>Vitamins:</strong> Eggs contain vitamins A, D, E, and B12; meat has B3 and B6.</p>
+    </div>
+    <div class="card">
+        <img src="duck.jpg" alt="Duck">
+        <h3>Duck</h3>
+        <p>Ducks are waterfowl kept for eggs, meat, and down feathers. They are adaptable and hardy animals.</p>
+        <p><strong>Vitamins:</strong> Eggs and meat provide vitamins B12, A, D, and E.</p>
+    </div>
+    <div class="card">
+        <img src="pig.jpg" alt="Pig">
+        <h3>Pig</h3>
+        <p>Pigs are raised mainly for pork. They are efficient at converting feed into protein.</p>
+        <p><strong>Vitamins:</strong> Pork provides vitamins B1, B3, B6, and B12.</p>
+    </div>
+    <div class="card">
+        <img src="sheep.jpg" alt="Sheep">
+        <h3>Sheep</h3>
+        <p>Sheep provide wool, meat, and milk. They are valuable in maintaining sustainable grazing systems.</p>
+        <p><strong>Vitamins:</strong> Sheep milk contains vitamins A, B2, and calcium.</p>
+    </div>
+    <div class="card">
+        <img src="goat.jpg" alt="Goat">
+        <h3>Goat</h3>
+        <p>Goats provide milk, meat, and fiber. They are hardy and can thrive in varied environments.</p>
+        <p><strong>Vitamins:</strong> Goat milk contains vitamins A, B2, and calcium.</p>
+    </div>
+</div>
+</section>
+
+<!-- Fruits Section -->
+<section id="fruits">
+<h2>Fruits</h2>
+<div class="card-container">
+    <div class="card">
+        <img src="mango.jpg" alt="Mango">
+        <h3>Mango</h3>
+        <p>Mangoes are tropical fruits known for their sweet taste and rich aroma.</p>
+        <p><strong>Vitamins:</strong> High in vitamins A, C, and E.</p>
+    </div>
+    <div class="card">
+        <img src="apple.jpg" alt="Apple">
+        <h3>Apple</h3>
+        <p>Apples are widely consumed fruits with high fiber and natural sweetness.</p>
+        <p><strong>Vitamins:</strong> Vitamins C and K; small amounts of B-complex vitamins.</p>
+    </div>
+    <div class="card">
+        <img src="orange.jpg" alt="Orange">
+        <h3>Orange</h3>
+        <p>Oranges are citrus fruits rich in antioxidants and refreshing flavor.</p>
+        <p><strong>Vitamins:</strong> Vitamin C, B1, B9, and small amounts of vitamin A.</p>
+    </div>
+    <div class="card">
+        <img src="watermelon.jpg" alt="Watermelon">
+        <h3>Watermelon</h3>
+        <p>Watermelons are juicy fruits that hydrate and refresh during hot seasons.</p>
+        <p><strong>Vitamins:</strong> Vitamins A, C, and B6.</p>
+    </div>
+    <div class="card">
+        <img src="grapes.jpg" alt="Grapes">
+        <h3>Grapes</h3>
+        <p>Grapes are small, sweet fruits eaten fresh or used to make juice and wine.</p>
+        <p><strong>Vitamins:</strong> Vitamins C, K, and B-complex vitamins.</p>
+    </div>
+    <div class="card">
+        <img src="banana.jpg" alt="Banana">
+        <h3>Banana</h3>
+        <p>Bananas are tropical fruits rich in potassium and easy to digest.</p>
+        <p><strong>Vitamins:</strong> Vitamins B6, C, and small amounts of A and E.</p>
+    </div>
+</div>
+</section>
+
+<!-- Vegetables Section -->
+<section id="vegetables">
+<h2>Vegetables</h2>
+<div class="card-container">
+    <div class="card">
+        <img src="cabbage.jpg" alt="Cabbage">
+        <h3>Cabbage</h3>
+        <p>Cabbage is a leafy vegetable used in salads, soups, and cooking.</p>
+        <p><strong>Vitamins:</strong> Vitamins C, K, and B6.</p>
+    </div>
+    <div class="card">
+        <img src="spinach.jpg" alt="Spinach">
+        <h3>Spinach</h3>
+        <p>Spinach is nutrient-rich and often used in salads or cooked dishes.</p>
+        <p><strong>Vitamins:</strong> Vitamins A, C, K1, and folate.</p>
+    </div>
+    <div class="card">
+        <img src="potato.jpg" alt="Potato">
+        <h3>Potato</h3>
+        <p>Potatoes are starchy tubers used in many recipes worldwide.</p>
+        <p><strong>Vitamins:</strong> Vitamins C and B6.</p>
+    </div>
+    <div class="card">
+        <img src="carrot.jpg" alt="Carrot">
+        <h3>Carrot</h3>
+        <p>Carrots are root vegetables high in beta-carotene and fiber.</p>
+        <p><strong>Vitamins:</strong> Vitamins A, K, and B6.</p>
+    </div>
+    <div class="card">
+        <img src="lettuce.jpg" alt="Lettuce">
+        <h3>Lettuce</h3>
+        <p>Lettuce is a leafy green often used in salads and sandwiches.</p>
+        <p><strong>Vitamins:</strong> Vitamins A, C, and K.</p>
+    </div>
+    <div class="card">
+        <img src="moringa.jpg" alt="Moringa">
+        <h3>Moringa</h3>
+        <p>Moringa is a leafy vegetable considered a superfood with high nutrient content.</p>
+        <p><strong>Vitamins:</strong> Vitamins A, C, E, and calcium.</p>
+    </div>
+</div>
+</section>
+
+</div>
+
+<footer>
+    <p>&copy; 2026 Albert Pingol. All Rights Reserved. AgriWebsite. Learn about animals, fruits, and vegetables for a healthy and sustainable life.</p>
+</footer>
+
+</body>
+</html>
